@@ -1,6 +1,6 @@
-![Profile Views](https://komarev.com/ghpvc/?username=lucaseduardocrp&color=006bed)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?color=0A66C2&size=24&width=800&lines=Bem-vindo+ao+meu+perfil)](https://git.io/typing-svg)
 
-# Lucas Eduardo
+# Lucas Continentino
 
 ### Software Engineer | AI Engineer
 
@@ -61,6 +61,14 @@
 
 - [Agent DevKit](https://github.com/lucaseduardocrp/agent-devkit) — Projeto open source voltado para desenvolvimento com agentes de IA.
 
+## GitHub Stats
+
+<a href="https://github.com/lucaseduardocrp">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=lucaseduardocrp&theme=dracula&show_icons=true&hide_border=true" alt="GitHub Statistics" />
+</a>
+<a href="https://github.com/lucaseduardocrp">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaseduardocrp&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
+</a>
 
 ## Onde me encontrar
 
