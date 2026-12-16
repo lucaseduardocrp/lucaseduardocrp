@@ -61,14 +61,6 @@
 
 - [Agent DevKit](https://github.com/lucaseduardocrp/agent-devkit) — Projeto open source voltado para desenvolvimento com agentes de IA.
 
-## GitHub Stats
-
-<a href="https://github.com/lucaseduardocrp">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=lucaseduardocrp&theme=dracula&show_icons=true&hide_border=true" alt="GitHub Statistics" />
-</a>
-<a href="https://github.com/lucaseduardocrp">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucaseduardocrp&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-</a>
 
 ## Onde me encontrar
 
